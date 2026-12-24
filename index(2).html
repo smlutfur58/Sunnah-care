@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunnah Care | সুন্নাহ কেয়ার</title>
+<meta name="description" content="Sunnah Care — গুঁড়া মসলা ও ইসলামিক পণ্যের অনলাইন শপ।">
+<style>
+:root{--green:#176b45;--deep:#104d34;--cream:#f7f8f2;--gold:#e8b94f;--ink:#1e2b24;--muted:#68766e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:#fff;color:var(--ink)}
+a{color:inherit;text-decoration:none}.top{background:var(--deep);color:#fff;text-align:center;padding:8px 12px;font-size:13px}
+header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 3px 18px #102c1b12}
+.head{max-width:1160px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:18px}
+.logo{font-weight:850;color:var(--green);font-size:24px;white-space:nowrap}.logo small{display:block;font-size:10px;letter-spacing:2px;color:#8a9b8e}
+.search{flex:1;display:flex;background:#f1f5f0;border-radius:30px;padding:5px 14px}.search input{border:0;outline:0;background:transparent;width:100%;padding:8px;font:inherit}
+.cartbtn,.primary{border:0;border-radius:25px;background:var(--green);color:#fff;padding:11px 18px;font-weight:700;cursor:pointer}
+nav{border-top:1px solid #edf0eb;display:flex;justify-content:center;gap:28px;padding:11px;overflow:auto;white-space:nowrap;font-size:14px;color:#43564a}
+.hero{background:linear-gradient(115deg,#eaf3e9,#f8f5e8);padding:52px 20px}
+.hero-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:25px}
+.kicker{color:var(--green);font-weight:800;letter-spacing:1px;font-size:13px}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.18;margin:12px 0;color:#173d2b}.hero p{color:#52665a;line-height:1.8;max-width:590px}
+.hero-art{min-height:230px;border-radius:30px;background:radial-gradient(circle at 50% 45%,#fff 0 20%,transparent 21%),linear-gradient(135deg,#d4e6d4,#f4e6bc);display:grid;place-items:center;font-size:100px;box-shadow:inset 0 0 0 1px #ffffff99}
+.perks{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.perk{background:#ffffffb8;border-radius:25px;padding:9px 13px;font-size:13px}
+section{max-width:1160px;margin:auto;padding:44px 20px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:20px}.section-head h2{margin:0;color:#173d2b;font-size:27px}.section-head p{margin:5px 0 0;color:var(--muted);font-size:14px}
+.filters{display:flex;gap:9px;overflow:auto;padding:4px 0 16px}.filter{border:1px solid #dce7dc;background:#fff;color:#365543;border-radius:22px;padding:9px 16px;white-space:nowrap;cursor:pointer}.filter.active{background:var(--green);color:white;border-color:var(--green)}
+.slider-wrap{position:relative}.product-track{display:flex;gap:0;overflow:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:5px 2px 18px;scrollbar-width:none}.product-track::-webkit-scrollbar{display:none}
+.product{flex:0 0 100%;scroll-snap-align:start;border:1px solid #e8eee7;border-radius:18px;overflow:hidden;background:white;box-shadow:0 6px 20px #163d2410;transition:.2s}
+.product:hover{transform:translateY(-4px);box-shadow:0 12px 26px #163d2418}
+.product-art{height:145px;display:grid;place-items:center;font-size:66px;background:linear-gradient(135deg,#edf5ec,#f8f1df)}
+.product-info{padding:14px}.tag{font-size:11px;color:var(--green);font-weight:700}.product h3{font-size:17px;margin:7px 0}.product p{font-size:12px;color:var(--muted);min-height:34px;margin:0 0 12px}
+.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}.price{font-size:12px;color:#65756a}.add{border:0;background:#e8f2e9;color:var(--green);border-radius:20px;padding:9px 12px;font-weight:750;cursor:pointer}
+.slide-controls{display:flex;gap:8px}.slide-controls button{border:1px solid #dce7dc;background:#fff;border-radius:50%;width:38px;height:38px;font-size:20px;cursor:pointer}
+.notice{background:#f5f8f2;border-radius:14px;padding:13px 16px;color:#5b6d60;font-size:13px;margin-top:12px}
+.cart-area{background:var(--cream);border-radius:22px;padding:24px}.cart-row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #e3e9df}.qty button{border:0;background:#e2eee2;border-radius:8px;padding:4px 9px;cursor:pointer}
+.checkout{display:grid;grid-template-columns:1fr 1fr;gap:22px}.checkout form{display:grid;gap:11px}.checkout input,.checkout textarea{width:100%;padding:12px;border:1px solid #dce5da;border-radius:10px;font:inherit}.checkout textarea{min-height:85px}
+.about{background:#f3f7f0;border-radius:22px;padding:26px;line-height:1.8}.footer{background:#123e2b;color:#eaf3eb;padding:30px 20px;text-align:center}.footer p{color:#c7d7cb;font-size:13px}
+.float-wa{position:fixed;right:18px;bottom:18px;background:#1fa65a;color:white;border-radius:30px;padding:13px 18px;font-weight:800;box-shadow:0 6px 20px #0002;z-index:20}
+.empty{color:var(--muted);font-size:14px;padding:14px 0}
+@media(max-width:700px){.head{flex-wrap:wrap;gap:10px}.logo{font-size:21px}.search{order:3;flex-basis:100%}.hero{padding:35px 18px}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:150px;font-size:75px}.hero h1{font-size:35px}nav{justify-content:flex-start;gap:20px}.section-head h2{font-size:23px}.product{flex-basis:100%}.product-art{height:125px}.checkout{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">🌿 Sunnah Care-এ স্বাগতম • অর্ডার ও পণ্যের বিস্তারিত জানতে WhatsApp করুন</div>
+<header>
+ <div class="head">
+  <a class="logo" href="#">🌿 Sunnah Care<small>TRUST • CARE • QUALITY</small></a>
+  <label class="search"><span>⌕</span><input id="search" placeholder="পণ্য খুঁজুন..."></label>
+  <button class="cartbtn" onclick="document.querySelector('#cart').scrollIntoView()">🛒 কার্ট <span id="count">0</span></button>
+ </div>
+ <nav><a href="#">হোম</a><a href="#products">সব পণ্য</a><a href="#products" onclick="setCategory('গুঁড়া মসলা')">গুঁড়া মসলা</a><a href="#products" onclick="setCategory('ইসলামিক পণ্য')">ইসলামিক পণ্য</a><a href="#cart">শপিং কার্ট</a><a href="#order">অর্ডার করুন</a><a href="#about">আমাদের সম্পর্কে</a></nav>
+</header>
+<div class="hero"><div class="hero-inner">
+ <div><div class="kicker">WELCOME TO SUNNAH CARE</div><h1>আপনার প্রয়োজনের<br>বিশ্বস্ত অনলাইন শপ</h1>
+ <p>দৈনন্দিন রান্নার গুঁড়া মসলা ও ইসলামিক প্রয়োজনীয় পণ্য—সহজে বেছে নিন, কার্টে যোগ করুন, WhatsApp-এ অর্ডারের অনুরোধ পাঠান।</p>
+ <a class="primary" href="#products">এখনই কেনাকাটা করুন →</a>
+ <div class="perks"><span class="perk">🌿 যত্নের সঙ্গে বাছাই করা পণ্য</span><span class="perk">🛍️ সহজ অনলাইন অর্ডার</span><span class="perk">💬 WhatsApp-এ যোগাযোগ</span></div></div>
+ <div class="hero-art">🛍️🌿</div>
+</div></div>
+<section id="products">
+ <div class="section-head"><div><h2>আমাদের পণ্যসমূহ</h2><p>পণ্যগুলো একটার পর একটা স্লাইড করে দেখুন</p></div><div class="slide-controls"><button aria-label="আগের পণ্য" onclick="slide(-1)">‹</button><button aria-label="পরের পণ্য" onclick="slide(1)">›</button></div></div>
+ <div class="filters"><button class="filter active" onclick="setCategory('সব পণ্য',this)">সব পণ্য</button><button class="filter" onclick="setCategory('গুঁড়া মসলা',this)">গুঁড়া মসলা</button><button class="filter" onclick="setCategory('ইসলামিক পণ্য',this)">ইসলামিক পণ্য</button><button class="filter" onclick="setCategory('উপহার',this)">গিফট কম্বো</button></div>
+ <div class="slider-wrap"><div class="product-track" id="track"></div></div>
+ <div class="notice">দাম, প্যাকেটের সাইজ ও স্টক WhatsApp-এ নিশ্চিত করে নেওয়া হবে।</div>
+</section>
+<section id="cart">
+ <div class="section-head"><div><h2>আপনার শপিং কার্ট</h2><p>অর্ডারের আগে পণ্য ও পরিমাণ দেখে নিন</p></div></div>
+ <div class="cart-area"><div id="cartItems" class="empty">এখনও কোনো পণ্য যোগ করা হয়নি। পণ্য তালিকা থেকে “কার্টে যোগ করুন” চাপুন।</div></div>
+</section>
+<section id="order">
+ <div class="section-head"><div><h2>অর্ডার সম্পন্ন করুন</h2><p>তথ্য পূরণ করে WhatsApp-এ অর্ডারের অনুরোধ পাঠান</p></div></div>
+ <div class="checkout"><div class="about"><h3>সহজে অর্ডার করুন</h3>আপনার পছন্দের পণ্য কার্টে যোগ করুন। নাম, মোবাইল নম্বর ও ঠিকানা দিয়ে WhatsApp-এ অর্ডারের অনুরোধ পাঠান।<p>পণ্যের মূল্য ও ডেলিভারি চার্জ অর্ডার নিশ্চিত করার আগে জানিয়ে দেওয়া হবে।</p><b>WhatsApp: 01684-444455</b></div>
+ <form id="orderForm"><input id="name" placeholder="আপনার নাম" required><input id="phone" placeholder="মোবাইল নম্বর" required><textarea id="address" placeholder="সম্পূর্ণ ঠিকানা" required></textarea><button class="primary" type="submit">WhatsApp-এ অর্ডার পাঠান</button><small>পেমেন্ট পদ্ধতি: ক্যাশ অন ডেলিভারি — অর্ডার নিশ্চিত করার সময় বিস্তারিত জেনে নিন।</small></form></div>
+</section>
+<section id="about"><div class="about"><h2>Sunnah Care সম্পর্কে</h2>আপনার দৈনন্দিন প্রয়োজনের গুঁড়া মসলা ও ইসলামিক পণ্য এক জায়গায় তুলে ধরাই Sunnah Care-এর লক্ষ্য। পণ্যের বিস্তারিত, মূল্য ও প্রাপ্যতা জানতে আমাদের সঙ্গে সরাসরি যোগাযোগ করুন।<p><b>Website:</b> thesunnahcare.com</p></div></section>
+<footer class="footer"><b>🌿 Sunnah Care</b><p>ইসলামিক পণ্য ও গুঁড়া মসলার অনলাইন শপ</p><p>WhatsApp: 01684-444455</p><small>© Sunnah Care. সর্বস্বত্ব সংরক্ষিত।</small></footer>
+<a class="float-wa" href="https://wa.me/8801684444455" target="_blank">☏ WhatsApp</a>
+<script>
+const products=[
+{name:'মরিচের গুঁড়া',cat:'গুঁড়া মসলা',desc:'কম, মিডিয়াম ও কড়া ঝাল',emoji:'🌶️'},
+{name:'হলুদের গুঁড়া',cat:'গুঁড়া মসলা',desc:'দৈনন্দিন রান্নার জন্য',emoji:'🟡'},
+{name:'জিরার গুঁড়া',cat:'গুঁড়া মসলা',desc:'সুগন্ধি মসলা',emoji:'🌿'},
+{name:'ধনিয়ার গুঁড়া',cat:'গুঁড়া মসলা',desc:'রান্নার প্রয়োজনীয় মসলা',emoji:'🍃'},
+{name:'শাহী মসলা',cat:'গুঁড়া মসলা',desc:'বিশেষ রান্নার জন্য',emoji:'🍲'},
+{name:'আতর',cat:'ইসলামিক পণ্য',desc:'বিভিন্ন সুগন্ধি',emoji:'🧴'},
+{name:'জায়নামাজ',cat:'ইসলামিক পণ্য',desc:'নামাজের প্রয়োজনীয় সামগ্রী',emoji:'🕌'},
+{name:'তাসবিহ',cat:'ইসলামিক পণ্য',desc:'সাধারণ ও ডিজিটাল',emoji:'📿'},
+{name:'টুপি',cat:'ইসলামিক পণ্য',desc:'বিভিন্ন ডিজাইন',emoji:'🧢'},
+{name:'মিসওয়াক',cat:'ইসলামিক পণ্য',desc:'দৈনন্দিন ব্যবহারের জন্য',emoji:'🌱'},
+{name:'সুরমা',cat:'ইসলামিক পণ্য',desc:'ইসলামিক পণ্য',emoji:'✨'},
+{name:'গিফট কম্বো',cat:'উপহার',desc:'উপহার দেওয়ার জন্য',emoji:'🎁'}
+];
+let cart={};let category='সব পণ্য';
+const track=document.getElementById('track');
+function render(){
+ const q=(document.getElementById('search').value||'').trim().toLowerCase();
+ const list=products.filter(p=>(category==='সব পণ্য'||p.cat===category)&&(!q||p.name.toLowerCase().includes(q)));
+ track.scrollTo({left:0,behavior:'instant'});
+ track.innerHTML=list.map(p=>`<article class="product"><div class="product-art">${p.emoji}</div><div class="product-info"><span class="tag">${p.cat}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="product-bottom"><span class="price">দাম জানতে যোগাযোগ</span><button class="add" onclick="add('${p.name}')">+ কার্টে যোগ</button></div></div></article>`).join('')||'<p class="empty">কোনো পণ্য পাওয়া যায়নি।</p>';
+}
+function setCategory(c,btn){category=c;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.textContent.trim()===(c==='সব পণ্য'?'সব পণ্য':c==='গুঁড়া মসলা'?'গুঁড়া মসলা':c==='ইসলামিক পণ্য'?'ইসলামিক পণ্য':'গিফট কম্বো')));render();}
+function slide(dir){
+ const step=track.clientWidth;
+ const max=track.scrollWidth-track.clientWidth;
+ let next=track.scrollLeft+dir*step;
+ if(next>max+5) next=0;
+ if(next<0) next=max;
+ track.scrollTo({left:next,behavior:'smooth'});
+}
+let autoSlideTimer;
+function startAutoSlide(){
+ clearInterval(autoSlideTimer);
+ autoSlideTimer=setInterval(()=>{
+  const max=track.scrollWidth-track.clientWidth;
+  if(max<=5)return;
+  if(track.scrollLeft>=max-5) track.scrollTo({left:0,behavior:'smooth'});
+  else track.scrollBy({left:track.clientWidth,behavior:'smooth'});
+ },3500);
+}
+track.addEventListener('touchstart',()=>clearInterval(autoSlideTimer),{passive:true});
+track.addEventListener('touchend',startAutoSlide,{passive:true});
+track.addEventListener('mouseenter',()=>clearInterval(autoSlideTimer));
+track.addEventListener('mouseleave',startAutoSlide);
+function add(name){cart[name]=(cart[name]||0)+1;renderCart();}
+function change(name,d){cart[name]+=d;if(cart[name]<=0)delete cart[name];renderCart();}
+function renderCart(){let entries=Object.entries(cart);document.getElementById('count').textContent=entries.reduce((a,[,n])=>a+n,0);document.getElementById('cartItems').innerHTML=entries.length?entries.map(([n,q])=>`<div class="cart-row"><b>${n}</b><span class="qty"><button onclick="change('${n}',-1)">−</button> ${q} <button onclick="change('${n}',1)">+</button></span></div>`).join(''):'<div class="empty">এখনও কোনো পণ্য যোগ করা হয়নি। পণ্য তালিকা থেকে “কার্টে যোগ করুন” চাপুন।</div>';}
+document.getElementById('search').addEventListener('input',render);
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();let entries=Object.entries(cart);if(!entries.length){alert('প্রথমে কার্টে পণ্য যোগ করুন।');return;}let items=entries.map(([n,q])=>`${n} — ${q}টি`).join('\n');let msg=`Sunnah Care অর্ডার অনুরোধ\nনাম: ${document.getElementById("name").value}\nমোবাইল: ${document.getElementById("phone").value}\nঠিকানা: ${document.getElementById("address").value}\nপণ্য:\n${items}\nদাম ও ডেলিভারি চার্জ জানাবেন।`;window.open('https://wa.me/8801684444455?text='+encodeURIComponent(msg),'_blank');});
+render();
+startAutoSlide();
+</script>
+</body></html>

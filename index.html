@@ -1,90 +1,278 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="bn">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Sunnah Care — আপনার দৈনন্দিন প্রয়োজনের বিশ্বস্ত অনলাইন বাজার।">
-<title>Sunnah Care | অনলাইন বাজার</title>
+<meta name="theme-color" content="#176b45">
+<title>Sunnah Care | Online Spice Shop</title>
 <style>
-:root{--green:#176b45;--green2:#eaf5ee;--ink:#17251d;--muted:#66756c;--cream:#fbfaf5;--line:#e7ece7;--orange:#f2a93b}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:var(--cream);color:var(--ink)}
-a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
-.top{background:#124b34;color:#fff;text-align:center;padding:8px 12px;font-size:13px}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.nav{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:20px}
-.logo{font-size:24px;font-weight:850;color:var(--green);white-space:nowrap}.logo span{color:var(--orange)}
-.search{flex:1;display:flex;background:#f5f7f4;border:1px solid var(--line);border-radius:12px;overflow:hidden}.search input{width:100%;border:0;background:transparent;padding:12px;outline:0}.search button{border:0;background:var(--green);color:white;padding:0 17px}
-.cartbtn,.primary{border:0;background:var(--green);color:#fff;padding:11px 16px;border-radius:10px;font-weight:700;cursor:pointer}.cartbtn{white-space:nowrap}
-.wrap{max-width:1120px;margin:auto;padding:24px 20px}
-.hero{background:linear-gradient(110deg,#e6f3e9,#f8f4e7);border-radius:22px;padding:36px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:20px;overflow:hidden}
-.eyebrow{color:var(--green);font-weight:800;font-size:13px}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin:10px 0}.hero p{color:var(--muted);max-width:520px;line-height:1.8}.hero-art{font-size:100px;text-align:center;filter:drop-shadow(0 12px 10px #9cb9a0)}
-.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:32px 0 16px}.sectionhead h2{margin:0;font-size:25px}.sectionhead p{margin:5px 0 0;color:var(--muted);font-size:14px}
-.categories{display:flex;gap:10px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:white;padding:9px 15px;border-radius:99px;cursor:pointer}.chip.active{background:var(--green);color:white;border-color:var(--green)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;min-width:0}.photo{height:130px;border-radius:12px;background:var(--green2);display:grid;place-items:center;font-size:64px}.product h3{font-size:16px;margin:12px 0 4px}.desc{font-size:13px;color:var(--muted);min-height:20px}.price{font-weight:800;color:var(--green);margin:12px 0}.product button{margin-top:auto;width:100%}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}.feature{background:#fff;border:1px solid var(--line);padding:18px;border-radius:14px}.feature b{display:block;margin:7px 0}.feature p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
-footer{background:#123f2e;color:#eaf4ed;margin-top:40px;padding:28px 20px;text-align:center}footer p{margin:6px;color:#c4d8cb;font-size:13px}
-.overlay{display:none;position:fixed;inset:0;background:#0008;z-index:10;justify-content:flex-end}.overlay.show{display:flex}.drawer{background:white;width:min(440px,100%);height:100%;padding:22px;overflow:auto}.drawerhead{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:#edf2ed;border-radius:8px;padding:8px 12px;cursor:pointer}.cartline{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:13px 0}.qty{display:flex;align-items:center;gap:8px}.qty button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 9px}.total{display:flex;justify-content:space-between;font-weight:850;font-size:19px;padding:18px 0}
-form{display:grid;gap:10px;margin-top:12px}form input,form textarea{border:1px solid var(--line);border-radius:9px;padding:11px;width:100%}form textarea{min-height:75px;resize:vertical}.hint{font-size:12px;color:var(--muted);line-height:1.6}.empty{text-align:center;color:var(--muted);padding:30px}
-@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;padding:25px}.hero-art{font-size:70px}.features{grid-template-columns:1fr}.nav{flex-wrap:wrap;gap:10px}.search{order:3;flex-basis:100%}}
-@media(max-width:420px){.wrap{padding:18px 13px}.grid{gap:10px}.product{padding:9px}.photo{height:105px;font-size:52px}.logo{font-size:21px}.cartbtn{margin-left:auto}}
+:root{--g:#176b45;--gd:#105337;--pale:#eaf5ee;--bg:#f7f8f5;--ink:#24352b;--muted:#718076;--line:#e7ece7;--orange:#f2a93b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Bengali",sans-serif}
+a{text-decoration:none;color:inherit}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.top{background:var(--gd);color:white;text-align:center;padding:8px;font-size:13px}
+header{background:white;position:sticky;top:0;z-index:10;box-shadow:0 2px 8px #00000009}
+.nav{max-width:1200px;margin:auto;padding:12px 18px;display:flex;align-items:center;gap:15px}
+.logo{font-size:25px;font-weight:900;color:var(--g);white-space:nowrap}
+.logo span{color:#d69b32}
+.search{display:flex;flex:1;background:#f2f5f2;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.search input{width:100%;border:0;background:transparent;padding:12px;outline:0}
+.search button{border:0;background:var(--g);color:white;padding:0 18px}
+.action{border:0;border-radius:8px;background:var(--g);color:white;padding:11px 15px;font-weight:700}
+.navbottom{background:#fff;border-top:1px solid var(--line)}
+.navlinks{max-width:1200px;margin:auto;padding:10px 18px;display:flex;gap:23px;overflow-x:auto;white-space:nowrap;font-size:14px}
+.navlinks a:hover{color:var(--g)}
+.wrap{max-width:1200px;margin:auto;padding:20px 18px}
+.hero{position:relative;overflow:hidden;border-radius:15px;background:linear-gradient(100deg,#e5f2e8,#f6f8ee);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;min-height:280px}
+.heroText{padding:35px}
+.hero small{color:var(--g);font-weight:800}
+.hero h1{font-size:clamp(29px,4vw,45px);line-height:1.25;margin:12px 0}
+.hero p{color:var(--muted);line-height:1.8}
+.hero img{width:100%;height:280px;object-fit:cover}
+.btn{display:inline-block;background:var(--g);color:white;border:0;border-radius:7px;padding:11px 17px;font-weight:750}
+.section{margin-top:28px}
+.heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}
+.heading h2{font-size:22px;margin:0}
+.heading small{color:var(--muted)}
+.catrow{display:flex;gap:12px;overflow-x:auto;padding:3px 2px 12px}
+.cat{min-width:115px;background:white;border:1px solid var(--line);border-radius:12px;padding:14px 10px;text-align:center}
+.cat .emoji{font-size:30px;display:block;margin-bottom:7px}
+.cat b{font-size:13px}
+.cat:hover{border-color:var(--g);background:var(--pale)}
+.slider{display:flex;gap:15px;overflow-x:auto;scroll-snap-type:x mandatory;padding:3px 2px 14px;scrollbar-width:thin}
+.card{flex:0 0 218px;background:white;border:1px solid var(--line);border-radius:12px;padding:11px;scroll-snap-align:start;display:flex;flex-direction:column;min-width:0}
+.photo{height:155px;background:#f0f3ed;border-radius:8px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:16px;margin:11px 0 4px}
+.desc{font-size:12px;color:var(--muted);min-height:19px}
+.price{color:var(--g);font-weight:800;margin:9px 0}
+.card select{width:100%;padding:9px;border:1px solid var(--line);border-radius:7px;background:white;margin:3px 0 9px}
+.card button{width:100%;margin-top:auto}
+.offer{background:var(--pale);border:1px solid #d9eadf;border-radius:12px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.offer b{font-size:18px;color:var(--gd)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:30px 0}
+.feature{background:white;border:1px solid var(--line);padding:17px;border-radius:10px}
+.feature strong{display:block;margin:7px 0}
+.feature p{font-size:13px;color:var(--muted);line-height:1.6;margin:0}
+footer{background:#123f2e;color:white;text-align:center;padding:28px 15px;margin-top:35px}
+footer p{font-size:13px;color:#d1e1d5}
+.overlay{display:none;position:fixed;inset:0;background:#0008;z-index:20;justify-content:flex-end}
+.overlay.show{display:flex}
+.drawer{background:white;width:min(450px,100%);height:100%;overflow:auto;padding:20px}
+.drawerhead{display:flex;align-items:center;justify-content:space-between}
+.close{border:0;background:#edf2ed;padding:9px;border-radius:7px}
+.cartline{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:13px 0}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{border:1px solid var(--line);background:white;padding:4px 10px;border-radius:5px}
+.total{display:flex;justify-content:space-between;font-weight:800;padding:16px 0}
+form{display:grid;gap:10px;margin-top:12px}
+form input,form textarea{padding:12px;border:1px solid var(--line);border-radius:8px;width:100%}
+form textarea{min-height:75px}
+.hint{font-size:12px;color:var(--muted);line-height:1.6}
+.empty{text-align:center;padding:25px;color:var(--muted)}
+@media(max-width:700px){
+ .nav{flex-wrap:wrap;gap:10px}
+ .search{order:3;flex-basis:100%}
+ .navbottom .navlinks{gap:17px}
+ .hero{grid-template-columns:1fr}
+ .heroText{padding:24px}
+ .hero img{height:180px}
+ .features{grid-template-columns:1fr}
+ .wrap{padding:16px 12px}
+ .card{flex-basis:185px}
+ .photo{height:130px}
+}
 </style>
 </head>
 <body>
-<div class="top">বিশ্বস্ত বাজার • সহজ অর্ডার • ঘরে পৌঁছে দেওয়ার ব্যবস্থা</div>
-<header><div class="nav">
-<a class="logo" href="#">Sunnah<span> Care</span></a>
-<div class="search"><input id="search" placeholder="পণ্য খুঁজুন..." aria-label="পণ্য খুঁজুন"><button onclick="renderProducts()">খুঁজুন</button></div>
-<button class="cartbtn" onclick="openCart()">🛒 কার্ট <span id="cartCount">0</span></button>
-</div></header>
+
+<div class="top">Sunnah Care | মানসম্মত গুঁড়া মসলা | সহজ WhatsApp অর্ডার</div>
+
+<header>
+ <div class="nav">
+  <a class="logo" href="#">Sunnah <span>Care</span></a>
+  <div class="search">
+   <input id="search" placeholder="আপনার প্রয়োজনীয় মসলা খুঁজুন...">
+   <button onclick="renderProducts()">খুঁজুন</button>
+  </div>
+  <button class="action" onclick="openCart()">🛒 কার্ট <span id="cartCount">0</span></button>
+ </div>
+ <div class="navbottom">
+  <nav class="navlinks">
+   <a href="#">হোম</a>
+   <a href="#categories">ক্যাটাগরি</a>
+   <a href="#products">সকল পণ্য</a>
+   <a href="#offers">অফার</a>
+   <a href="#contact">যোগাযোগ</a>
+  </nav>
+ </div>
+</header>
+
 <main class="wrap">
-<section class="hero">
-<div><div class="eyebrow">আপনার দৈনন্দিন বাজার, এখন হাতের মুঠোয়</div><h1>বিশুদ্ধ পণ্য,<br>সহজ কেনাকাটা</h1><p>Sunnah Care-এ স্বাগতম। প্রয়োজনীয় নিত্যপণ্য বেছে নিন, কার্টে যোগ করুন এবং সহজেই অর্ডার পাঠান।</p><a class="primary" href="#products" style="display:inline-block">কেনাকাটা শুরু করুন</a></div>
-<div class="hero-art" aria-hidden="true">🛍️🥬</div>
-</section>
-<div class="sectionhead"><div><h2>ক্যাটাগরি</h2><p>আপনার প্রয়োজনীয় বিভাগ বেছে নিন</p></div></div>
-<div class="categories" id="categories"></div>
-<div class="sectionhead" id="products"><div><h2>জনপ্রিয় পণ্য</h2><p>পছন্দের পণ্য কার্টে যোগ করুন</p></div></div>
-<div class="grid" id="productGrid"></div>
-<div class="features">
-<div class="feature">🚚<b>সহজ ডেলিভারি</b><p>আপনার এলাকায় ডেলিভারি সুবিধা সম্পর্কে অর্ডারের সময় জানানো হবে।</p></div>
-<div class="feature">🛒<b>সহজ অর্ডার</b><p>পণ্য বাছাই করে কার্ট থেকে অর্ডারের তথ্য পাঠান।</p></div>
-<div class="feature">🤝<b>বিশ্বস্ত সেবা</b><p>পণ্যের দাম ও অর্ডার নিশ্চিত করে কেনাকাটা সম্পন্ন করুন।</p></div>
-</div>
+ <section class="hero">
+  <div class="heroText">
+   <small>WELCOME TO SUNNAH CARE</small>
+   <h1>রান্নার স্বাদে<br>বিশুদ্ধ মসলার ছোঁয়া</h1>
+   <p>মরিচ, হলুদ, জিরা, ধনিয়া ও শাহী মসলা—আপনার প্রতিদিনের রান্নার প্রয়োজনীয় মসলা এক জায়গায়।</p>
+   <a class="btn" href="#products">এখনই কেনাকাটা করুন</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1771541897176-44a3e01dc484?auto=format&fit=crop&w=1000&q=85" alt="বিভিন্ন রঙের মসলা">
+ </section>
+
+ <section class="section" id="categories">
+  <div class="heading"><h2>ক্যাটাগরি</h2><small>আপনার পছন্দ বেছে নিন</small></div>
+  <div class="catrow">
+   <a class="cat" href="#products"><span class="emoji">🌶️</span><b>মরিচের গুঁড়া</b></a>
+   <a class="cat" href="#products"><span class="emoji">🟡</span><b>হলুদের গুঁড়া</b></a>
+   <a class="cat" href="#products"><span class="emoji">🌾</span><b>জিরার গুঁড়া</b></a>
+   <a class="cat" href="#products"><span class="emoji">🌿</span><b>ধনিয়ার গুঁড়া</b></a>
+   <a class="cat" href="#products"><span class="emoji">🫙</span><b>শাহী মসলা</b></a>
+  </div>
+ </section>
+
+ <section class="section" id="offers">
+  <div class="offer">
+   <div><b>আপনার রান্নার প্রয়োজনীয় মসলা</b><div class="hint">পছন্দের পণ্য বেছে অর্ডার করুন</div></div>
+   <a class="btn" href="#products">পণ্য দেখুন</a>
+  </div>
+ </section>
+
+ <section class="section" id="products">
+  <div class="heading">
+   <div><h2>আমাদের পণ্য</h2><small>পণ্য দেখতে ডানে-বামে সরান →</small></div>
+  </div>
+  <div class="slider" id="productGrid"></div>
+ </section>
+
+ <section class="features">
+  <div class="feature">🌿<strong>যত্নসহকারে প্রস্তুত</strong><p>মসলা বাছাই, পরিষ্কার ও প্রস্তুতের প্রতি গুরুত্ব দেওয়া হয়।</p></div>
+  <div class="feature">🛒<strong>সহজ কেনাকাটা</strong><p>পছন্দের পণ্য ও প্যাক সাইজ বেছে কার্টে যোগ করুন।</p></div>
+  <div class="feature">🤝<strong>সরাসরি যোগাযোগ</strong><p>WhatsApp-এ অর্ডার ও ডেলিভারি নিশ্চিত করুন।</p></div>
+ </section>
 </main>
-<footer><strong>Sunnah Care</strong><p>আপনার নিত্যপ্রয়োজনীয় অনলাইন বাজার</p><p>© <span id="year"></span> Sunnah Care. সর্বস্বত্ব সংরক্ষিত।</p></footer>
-<div class="overlay" id="overlay" onclick="if(event.target===this)closeCart()"><aside class="drawer">
-<div class="drawerhead"><h2>আপনার কার্ট</h2><button class="close" onclick="closeCart()">বন্ধ করুন ✕</button></div>
-<div id="cartItems"></div><div class="total"><span>সর্বমোট</span><span id="total">৳০</span></div>
-<h3>অর্ডারের তথ্য</h3>
-<form id="orderForm">
-<input id="customer" placeholder="আপনার নাম" required>
-<input id="phone" type="tel" placeholder="মোবাইল নম্বর" required>
-<textarea id="address" placeholder="সম্পূর্ণ ডেলিভারি ঠিকানা" required></textarea>
-<button class="primary" type="submit">অর্ডার পাঠান</button>
-</form>
-<p class="hint">নোট: অর্ডার পাঠানোর জন্য WhatsApp নম্বর কনফিগার করতে হবে। নিচের কোডে YOUR_WHATSAPP_NUMBER-এর জায়গায় দেশের কোডসহ আপনার নম্বর বসান (যেমন 8801XXXXXXXXX)।</p>
-</aside></div>
+
+<footer id="contact">
+ <strong>Sunnah Care</strong>
+ <p>আপনার দৈনন্দিন রান্নার মসলা সঙ্গী</p>
+ <p>WhatsApp: 01684444455</p>
+ <p>© <span id="year"></span> Sunnah Care. সর্বস্বত্ব সংরক্ষিত।</p>
+</footer>
+
+<div class="overlay" id="overlay" onclick="if(event.target===this)closeCart()">
+ <aside class="drawer">
+  <div class="drawerhead">
+   <h2>আপনার কার্ট</h2>
+   <button class="close" onclick="closeCart()">বন্ধ করুন ✕</button>
+  </div>
+  <div id="cartItems"></div>
+  <div class="total"><span>সর্বমোট</span><span>WhatsApp-এ দাম নিশ্চিত হবে</span></div>
+  <h3>ডেলিভারির তথ্য</h3>
+  <form id="orderForm">
+   <input id="customer" placeholder="আপনার নাম" required>
+   <input id="phone" type="tel" placeholder="মোবাইল নম্বর" required>
+   <textarea id="address" placeholder="সম্পূর্ণ ডেলিভারি ঠিকানা" required></textarea>
+   <button class="action" type="submit">WhatsApp-এ অর্ডার পাঠান</button>
+  </form>
+  <p class="hint">পণ্যের দাম ও ডেলিভারি চার্জ WhatsApp-এ নিশ্চিত করা হবে।</p>
+ </aside>
+</div>
+
 <script>
+const WHATSAPP_NUMBER="8801684444555";
+
 const products=[
-{id:1,name:"মিনিকেট চাল",category:"চাল-ডাল",price:75,unit:"কেজি",emoji:"🍚",desc:"প্রতি কেজি"},
-{id:2,name:"মসুর ডাল",category:"চাল-ডাল",price:130,unit:"কেজি",emoji:"🫘",desc:"প্রতি কেজি"},
-{id:3,name:"সয়াবিন তেল",category:"তেল-মসলা",price:175,unit:"লিটার",emoji:"🫗",desc:"প্রতি লিটার"},
-{id:4,name:"আলু",category:"সবজি",price:35,unit:"কেজি",emoji:"🥔",desc:"প্রতি কেজি"},
-{id:5,name:"পেঁয়াজ",category:"সবজি",price:60,unit:"কেজি",emoji:"🧅",desc:"প্রতি কেজি"},
-{id:6,name:"টমেটো",category:"সবজি",price:50,unit:"কেজি",emoji:"🍅",desc:"প্রতি কেজি"},
-{id:7,name:"আপেল",category:"ফল",price:220,unit:"কেজি",emoji:"🍎",desc:"প্রতি কেজি"},
-{id:8,name:"খেজুর",category:"ফল",price:280,unit:"প্যাকেট",emoji:"🌴",desc:"প্রতি প্যাকেট"}
+ {id:1,name:"মরিচের গুঁড়া",desc:"প্রতিদিনের রান্নার জন্য",img:"https://images.unsplash.com/photo-1641296834707-bbe46429d945?auto=format&fit=crop&w=700&q=85"},
+ {id:2,name:"হলুদের গুঁড়া",desc:"উজ্জ্বল হলুদের গুঁড়া",img:"https://images.unsplash.com/photo-1756361946964-f835b200d5d2?auto=format&fit=crop&w=700&q=85"},
+ {id:3,name:"জিরার গুঁড়া",desc:"সুগন্ধি জিরার মসলা",img:"https://images.unsplash.com/photo-1773869910193-c7ae23145ac9?auto=format&fit=crop&w=700&q=85"},
+ {id:4,name:"ধনিয়ার গুঁড়া",desc:"রান্নার স্বাদ বাড়াতে",img:"https://images.unsplash.com/photo-1633881614907-8587c9b93c2f?auto=format&fit=crop&w=700&q=85"},
+ {id:5,name:"শাহী মসলা",desc:"বিশেষ রান্নার জন্য",img:"https://images.unsplash.com/photo-1771541897176-44a3e01dc484?auto=format&fit=crop&w=700&q=85"}
 ];
-let cart={},activeCategory="সব";
-const money=n=>"৳"+Number(n).toLocaleString("bn-BD");
-function renderCategories(){let cats=["সব",...new Set(products.map(p=>p.category))];document.getElementById("categories").innerHTML=cats.map(c=>`<button class="chip ${c===activeCategory?'active':''}" onclick="activeCategory='${c}';renderCategories();renderProducts()">${c}</button>`).join("")}
-function renderProducts(){let q=document.getElementById("search").value.trim().toLowerCase();let list=products.filter(p=>(activeCategory==="সব"||p.category===activeCategory)&&p.name.toLowerCase().includes(q));document.getElementById("productGrid").innerHTML=list.length?list.map(p=>`<article class="product"><div class="photo">${p.emoji}</div><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price">${money(p.price)} / ${p.unit}</div><button class="primary" onclick="addToCart(${p.id})">কার্টে যোগ করুন</button></article>`).join(""):'<p class="empty">কোনো পণ্য পাওয়া যায়নি।</p>'}
-function addToCart(id){cart[id]=(cart[id]||0)+1;updateCart()}
-function changeQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];updateCart()}
-function updateCart(){let count=Object.values(cart).reduce((a,b)=>a+b,0);document.getElementById("cartCount").textContent=count;let entries=Object.entries(cart);document.getElementById("cartItems").innerHTML=entries.length?entries.map(([id,qty])=>{let p=products.find(x=>x.id==id);return `<div class="cartline"><div><b>${p.name}</b><div class="hint">${money(p.price)} × ${qty}</div></div><div class="qty"><button onclick="changeQty(${id},-1)">−</button>${qty}<button onclick="changeQty(${id},1)">+</button></div></div>`}).join(""):'<div class="empty">আপনার কার্ট এখনো খালি।</div>';let sum=entries.reduce((s,[id,q])=>s+products.find(p=>p.id==id).price*q,0);document.getElementById("total").textContent=money(sum)}
-function openCart(){document.getElementById("overlay").classList.add("show")}function closeCart(){document.getElementById("overlay").classList.remove("show")}
+
+let cart={};
+
+function renderProducts(){
+ const q=document.getElementById("search").value.trim().toLowerCase();
+ const list=products.filter(p=>p.name.toLowerCase().includes(q));
+ document.getElementById("productGrid").innerHTML=list.length?
+ list.map(p=>`
+ <article class="card">
+  <div class="photo"><img src="${p.img}" alt="${p.name}" loading="lazy"></div>
+  <h3>${p.name}</h3>
+  <div class="desc">${p.desc}</div>
+  <div class="price">দাম জানতে যোগাযোগ করুন</div>
+  <select id="size-${p.id}">
+   <option value="৫০ গ্রাম">৫০ গ্রাম</option>
+   <option value="১০০ গ্রাম">১০০ গ্রাম</option>
+   <option value="২৫০ গ্রাম">২৫০ গ্রাম</option>
+   <option value="৫০০ গ্রাম">৫০০ গ্রাম</option>
+  </select>
+  <button class="action" onclick="addToCart(${p.id})">কার্টে যোগ করুন</button>
+ </article>`).join(""):'<div class="empty">কোনো পণ্য পাওয়া যায়নি।</div>';
+}
+
+function addToCart(id){
+ const size=document.getElementById("size-"+id).value;
+ const key=id+"-"+size;
+ if(!cart[key])cart[key]={id,size,qty:0};
+ cart[key].qty++;
+ updateCart();
+}
+function changeQty(key,d){
+ if(!cart[key])return;
+ cart[key].qty+=d;
+ if(cart[key].qty<=0)delete cart[key];
+ updateCart();
+}
+function updateCart(){
+ const entries=Object.entries(cart);
+ document.getElementById("cartCount").textContent=
+ entries.reduce((s,[k,v])=>s+v.qty,0);
+ document.getElementById("cartItems").innerHTML=entries.length?
+ entries.map(([key,item])=>{
+ const p=products.find(x=>x.id===item.id);
+ return `<div class="cartline">
+ <div><b>${p.name}</b><div class="hint">${item.size}</div></div>
+ <div class="qty">
+ <button onclick="changeQty('${key}',-1)">−</button>
+ ${item.qty}
+ <button onclick="changeQty('${key}',1)">+</button>
+ </div></div>`;
+ }).join(""):'<div class="empty">আপনার কার্ট এখনো খালি।</div>';
+}
+function openCart(){document.getElementById("overlay").classList.add("show")}
+function closeCart(){document.getElementById("overlay").classList.remove("show")}
+
 document.getElementById("search").addEventListener("input",renderProducts);
-document.getElementById("orderForm").addEventListener("submit",e=>{e.preventDefault();if(!Object.keys(cart).length){alert("প্রথমে কার্টে পণ্য যোগ করুন।");return}const phoneNumber="YOUR_WHATSAPP_NUMBER";if(phoneNumber==="YOUR_WHATSAPP_NUMBER"){alert("ওয়েবসাইট চালুর আগে কোডে YOUR_WHATSAPP_NUMBER-এর জায়গায় আপনার WhatsApp নম্বর বসাতে হবে।");return}let lines=Object.entries(cart).map(([id,q])=>{let p=products.find(x=>x.id==id);return `${p.name} × ${q} = ${money(p.price*q)}`});let total=Object.entries(cart).reduce((s,[id,q])=>s+products.find(p=>p.id==id).price*q,0);let msg=`Sunnah Care অর্ডার%0Aনাম: ${document.getElementById("customer").value}%0Aমোবাইল: ${document.getElementById("phone").value}%0Aঠিকানা: ${document.getElementById("address").value}%0Aপণ্য:%0A${lines.join("%0A")}%0Aসর্বমোট: ${money(total)}`;window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(decodeURIComponent(msg))}`,"_blank")});
-document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();updateCart();
+
+document.getElementById("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ if(!Object.keys(cart).length){
+  alert("প্রথমে কার্টে পণ্য যোগ করুন।");
+  return;
+ }
+ const lines=Object.values(cart).map(item=>{
+  const p=products.find(x=>x.id===item.id);
+  return `${p.name} - ${item.size} × ${item.qty}`;
+ });
+ const msg=[
+ "আসসালামু আলাইকুম, Sunnah Care থেকে অর্ডার করতে চাই।",
+ "নাম: "+document.getElementById("customer").value,
+ "মোবাইল: "+document.getElementById("phone").value,
+ "ঠিকানা: "+document.getElementById("address").value,
+ "পণ্য:",
+ ...lines,
+ "দয়া করে দাম ও ডেলিভারি চার্জ জানাবেন।"
+ ].join("\n");
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
+});
+
+document.getElementById("year").textContent=new Date().getFullYear();
+renderProducts();
+updateCart();
 </script>
-</body></html>
+</body>
+</html>
+

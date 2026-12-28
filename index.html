@@ -1,21 +1,31 @@
 <!DOCTYPE html>
 <html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sunnah Care | বিশুদ্ধ মসলা</title>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:'Hind Siliguri',sans-serif;background:#FBF9F5;color:#222831}
 .top{background:#222831;color:#fff;font-size:13px;text-align:center;padding:7px}.top b{color:#F48721}
 header{background:#fff;padding:10px 14px;position:sticky;top:0;z-index:20;box-shadow:0 2px 12px #0001}
-.hrow{display:flex;align-items:center;gap:10px}.logo{font-size:24px;font-weight:700;white-space:nowrap}.logo span{color:#F48721}.logo small{display:block;font-size:11px;color:#767A7A;font-weight:400}
+.hrow{display:flex;align-items:center;gap:10px}.logo{font-size:24px;font-weight:800;white-space:nowrap}.logo span{color:#F48721}.logo small{display:block;font-size:11px;color:#767A7A;font-weight:400}
 .search{flex:1;display:flex;background:#F8F8F8;border:1px solid #eee;border-radius:25px;overflow:hidden}.search input{flex:1;border:0;padding:11px 14px;outline:none;font-family:inherit}.search button{background:#F48721;color:#fff;border:0;padding:0 16px;font-weight:700}
 .cartbtn{background:#F48721;color:#fff;border:0;padding:10px 14px;border-radius:20px;font-weight:700}
-.cats{display:flex;gap:8px;overflow:auto;padding:10px 14px;background:#fff}.cats button{white-space:nowrap;border:1px solid #F48721;background:#fff;color:#F48721;padding:7px 14px;border-radius:20px;font-weight:600}.cats button.on{background:#F48721;color:#fff}
-.slider{margin:12px;border-radius:16px;overflow:hidden;position:relative;height:190px}
-.slide{position:absolute;inset:0;display:none;align-items:center;justify-content:space-between;padding:18px;color:#fff}
-.slide.on{display:flex}.s1{background:linear-gradient(135deg,#F48721,#FFB25E)}.s2{background:linear-gradient(135deg,#0a6b3a,#2ecc71)}.s3{background:linear-gradient(135deg,#8e44ad,#e67e22)}
-.slide h2{margin:0;font-size:23px}.slide a{background:#fff;color:#000;padding:9px 16px;border-radius:20px;text-decoration:none;font-weight:700;display:inline-block;margin-top:6px}
-.slideimg{width:110px;height:150px;border-radius:12px;background:#fff;object-fit:cover;flex-shrink:0;border:3px solid #fff}
-.dots{text-align:center}.dots span{display:inline-block;width:8px;height:8px;background:#ddd;border-radius:50%;margin:0 3px}.dots span.on{background:#F48721;width:20px;border-radius:10px}
+.cats{display:flex;gap:8px;overflow:auto;padding:10px 14px;background:#fff;scrollbar-width:none}.cats button{white-space:nowrap;border:1px solid #F48721;background:#fff;color:#F48721;padding:7px 14px;border-radius:20px;font-weight:600}.cats button.on{background:#F48721;color:#fff}
+/* --- PRO SLIDER --- */
+.slider{margin:12px;border-radius:18px;overflow:hidden;position:relative;height:230px;box-shadow:0 6px 20px #0002}
+.track{display:flex;height:100%;transition:transform .6s ease}
+.slide{min-width:100%;height:100%;position:relative;display:flex;align-items:center;padding:18px;color:#fff;overflow:hidden}
+.slide img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.05) 75%)}
+.slide-content{position:relative;z-index:2;max-width:68%}
+.pill{background:#FFD700;color:#000;font-size:12px;font-weight:800;padding:4px 10px;border-radius:20px;display:inline-block}
+.slide h2{margin:8px 0 4px;font-size:26px;line-height:1.2;font-weight:800;text-shadow:0 2px 8px #0008}
+.slide p{margin:0 0 10px;font-size:14px;opacity:.95}
+.price-row{display:flex;align-items:center;gap:8px;margin-bottom:12px}.price-row b{font-size:22px;color:#FFD700}.price-row s{opacity:.7;font-size:14px}
+.buy{background:#F48721;color:#fff;text-decoration:none;padding:10px 22px;border-radius:25px;font-weight:800;display:inline-block;box-shadow:0 4px 12px #0004}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:#fff;color:#000;border:0;width:34px;height:34px;border-radius:50%;font-size:18px;font-weight:800;box-shadow:0 2px 8px #0004}
+.arrow.l{left:8px}.arrow.r{right:8px}
+.dots{position:absolute;bottom:10px;left:0;right:0;text-align:center;z-index:3}.dots span{display:inline-block;width:8px;height:8px;background:#fff8;border-radius:50%;margin:0 3px;cursor:pointer}.dots span.on{background:#fff;width:22px;border-radius:10px}
+/* --- END SLIDER --- */
 .sec{padding:4px 14px}.sec h2{font-size:20px;margin:10px 0}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 14px 14px}
 .card{background:#fff;border-radius:14px;padding:10px;box-shadow:0 2px 10px #0001;position:relative}.badge{position:absolute;top:10px;left:10px;background:#BFDB38;padding:3px 8px;border-radius:12px;font-size:12px;font-weight:700;z-index:2}
@@ -34,13 +44,19 @@ input[type=text]{width:100%;padding:12px;margin:6px 0;border:1px solid #ddd;bord
 <body>
 <div class="top">🚚 সমগ্র বাংলাদেশে ডেলিভারি চার্জ মাত্র <b>১৩০ টাকা</b> | ক্যাশ অন ডেলিভারি</div>
 <header><div class="hrow"><div class="logo">Sunnah<span>Care</span><small>বিশুদ্ধ মসলা, ঘরের স্বাদ</small></div><button class="cartbtn" onclick="openCart()">🛒 কার্ট <span id="count">0</span></button></div><div class="hrow" style="margin-top:10px"><div class="search"><input id="search" oninput="filter()" placeholder="মসলা খুঁজুন..."><button onclick="filter()">সার্চ</button></div></div></header>
-<div class="cats"><button class="on" onclick="showAll(this)">সবগুলো</button><button onclick="filt('গুঁড়া',this)">গুঁড়া মসলা</button><button onclick="filt('শাহী',this)">শাহী মসলা</button></div>
-<div class="slider">
-<div class="slide s1 on"><div><p>🌿 ১০০% খাঁটি</p><h2>মরিচ গুঁড়া<br>৫০০ গ্রাম ৪৫০ টাকা</h2><a href="#products">কিনুন →</a></div><img class="slideimg" src="morich.jpg"></div>
-<div class="slide s2"><div><p>🟡 প্রতিদিনের রান্না</p><h2>হলুদ গুঁড়া<br>৫০০ গ্রাম ৩২০ টাকা</h2><a href="#products">কিনুন →</a></div><img class="slideimg" src="holud.jpg"></div>
-<div class="slide s3"><div><p>🍖 স্পেশাল</p><h2>শাহী মাংসের মসলা<br>৫০০ গ্রাম ৯৫০ টাকা</h2><a href="#products">কিনুন →</a></div><img class="slideimg" src="shahi.jpg"></div>
+<div class="cats"><button class="on" onclick="showAll(this)">সবগুলো</button><button onclick="filt('হলুদ',this)">🟡 হলুদ গুঁড়া</button><button onclick="filt('মরিচ',this)">🌶️ মরিচ গুঁড়া</button><button onclick="filt('জিরা',this)">🤎 জিরা গুঁড়া</button><button onclick="filt('ধনিয়া',this)">🌿 ধনিয়া গুঁড়া</button><button onclick="filt('শাহী',this)">🍖 শাহী মসলা</button></div>
+
+<div class="slider" id="slider">
+<div class="track" id="track">
+<div class="slide"><img class="bg" src="morich.jpg"><div class="slide-content"><span class="pill">🔥 BEST SELLER • ১৫% ছাড়</span><h2>খাঁটি মরিচ গুঁড়া</h2><p>ঝাল আর রঙে সেরা — একদম ভেজালমুক্ত</p><div class="price-row"><b>৳৪৫০</b><s>৳৫৩০</s><span style="font-size:12px">/ ৫০০ গ্রাম</span></div><a class="buy" href="#products">এখনই কিনুন →</a></div></div>
+<div class="slide"><img class="bg" src="holud.jpg"><div class="slide-content"><span class="pill">🟡 প্রতিদিনের রান্না • ফ্রেশ</span><h2>পিউর হলুদ গুঁড়া</h2><p>কোনো রং নেই, ১০০% আসল হলুদ</p><div class="price-row"><b>৳৩২০</b><s>৳৩৮০</s><span style="font-size:12px">/ ৫০০ গ্রাম</span></div><a class="buy" href="#products">এখনই কিনুন →</a></div></div>
+<div class="slide"><img class="bg" src="shahi.jpg"><div class="slide-content"><span class="pill">🍖 স্পেশাল • শাহী স্বাদ</span><h2>শাহী মাংসের মসলা</h2><p>বিয়ে বাড়ির মতো স্বাদ এখন ঘরেই</p><div class="price-row"><b>৳৯৫০</b><s>৳১১০০</s><span style="font-size:12px">/ ৫০০ গ্রাম</span></div><a class="buy" href="#products">এখনই কিনুন →</a></div></div>
+<div class="slide"><img class="bg" src="jira.jpg"><div class="slide-content"><span class="pill">🤎 সুগন্ধি • প্রিমিয়াম</span><h2>আস্ত জিরা গুঁড়া</h2><p>ভাজা জিরার ঘ্রাণে রান্না হবে স্পেশাল</p><div class="price-row"><b>৳৬৮০</b><s>৳৮০০</s><span style="font-size:12px">/ ৫০০ গ্রাম</span></div><a class="buy" href="#products">এখনই কিনুন →</a></div></div>
 </div>
-<div class="dots"><span class="on"></span><span></span><span></span></div>
+<button class="arrow l" onclick="move(-1)">‹</button><button class="arrow r" onclick="move(1)">›</button>
+<div class="dots" id="dots"><span class="on" onclick="go(0)"></span><span onclick="go(1)"></span><span onclick="go(2)"></span><span onclick="go(3)"></span></div>
+</div>
+
 <div class="sec"><h2>🔥 বেস্ট সেলিং মসলা</h2></div>
 <div class="grid" id="products"></div>
 <div class="why"><div>🌿<b>১০০% খাঁটি</b>কোনো রং নেই</div><div>📦<b>ফ্রেশ প্যাকিং</b>যত্নসহকারে</div><div>💵<b>ক্যাশ অন ডেলিভারি</b>সারা বাংলাদেশ</div></div>
@@ -50,10 +66,10 @@ input[type=text]{width:100%;padding:12px;margin:6px 0;border:1px solid #ddd;bord
 <div id="cartBox"><div class="box"><h2>🛒 আপনার কার্ট <button style="float:right;border:0;background:#eee;padding:6px 10px;border-radius:20px" onclick="closeCart()">✕</button></h2><div id="items"></div><div id="total" style="font-weight:700;margin:12px 0;font-size:17px"></div><input id="name" type="text" placeholder="আপনার নাম"><input id="phone" type="text" placeholder="মোবাইল নম্বর"><input id="addr" type="text" placeholder="সম্পূর্ণ ঠিকানা"><button class="order" onclick="order()">WhatsApp এ অর্ডার পাঠান →</button></div></div>
 <script>
 let products=[
-{name:"হলুদ গুঁড়া",desc:"প্রতিদিনের রান্নার সঙ্গী",img:"holud.jpg",tag:"গুঁড়া",v:[["৫০ গ্রাম",40,50],["১০০ গ্রাম",70,85],["২০০ গ্রাম",130,160],["৫০০ গ্রাম",320,380],["১ কেজি",600,720]]},
-{name:"মরিচ গুঁড়া",desc:"ঝাল ও রঙে সেরা",img:"morich.jpg",tag:"গুঁড়া",v:[["৫০ গ্রাম",60,75],["১০০ গ্রাম",110,130],["২০০ গ্রাম",200,240],["৫০০ গ্রাম",450,530],["১ কেজি",850,1000]]},
-{name:"জিরা গুঁড়া",desc:"সুগন্ধি মসলা",img:"jira.jpg",tag:"গুঁড়া",v:[["৫০ গ্রাম",80,95],["১০০ গ্রাম",150,180],["২০০ গ্রাম",280,330],["৫০০ গ্রাম",680,800],["১ কেজি",1300,1550]]},
-{name:"ধনিয়া গুঁড়া",desc:"রান্নায় ঘ্রাণ আনবে",img:"dhonia.jpg",tag:"গুঁড়া",v:[["৫০ গ্রাম",40,50],["১০০ গ্রাম",70,85],["২০০ গ্রাম",130,160],["৫০০ গ্রাম",320,380],["১ কেজি",600,720]]},
+{name:"হলুদ গুঁড়া",desc:"প্রতিদিনের রান্নার সঙ্গী",img:"holud.jpg",tag:"হলুদ",v:[["৫০ গ্রাম",40,50],["১০০ গ্রাম",70,85],["২০০ গ্রাম",130,160],["৫০০ গ্রাম",320,380],["১ কেজি",600,720]]},
+{name:"মরিচ গুঁড়া",desc:"ঝাল ও রঙে সেরা",img:"morich.jpg",tag:"মরিচ",v:[["৫০ গ্রাম",60,75],["১০০ গ্রাম",110,130],["২০০ গ্রাম",200,240],["৫০০ গ্রাম",450,530],["১ কেজি",850,1000]]},
+{name:"জিরা গুঁড়া",desc:"সুগন্ধি মসলা",img:"jira.jpg",tag:"জিরা",v:[["৫০ গ্রাম",80,95],["১০০ গ্রাম",150,180],["২০০ গ্রাম",280,330],["৫০০ গ্রাম",680,800],["১ কেজি",1300,1550]]},
+{name:"ধনিয়া গুঁড়া",desc:"রান্নায় ঘ্রাণ আনবে",img:"dhonia.jpg",tag:"ধনিয়া",v:[["৫০ গ্রাম",40,50],["১০০ গ্রাম",70,85],["২০০ গ্রাম",130,160],["৫০০ গ্রাম",320,380],["১ কেজি",600,720]]},
 {name:"শাহী মাংসের মসলা",desc:"মাংসের রান্নায় বিশেষ স্বাদ",img:"shahi.jpg",tag:"শাহী",v:[["৫০ গ্রাম",110,130],["১০০ গ্রাম",210,250],["২০০ গ্রাম",400,470],["৫০০ গ্রাম",950,1100],["১ কেজি",1850,2150]]}
 ];
 let cart=[];
@@ -63,12 +79,15 @@ let oi=products.indexOf(p);
 return `<div class="card"><div class="badge">BEST SELLER</div><img class="pimg" src="${p.img}"><h3>${p.name}</h3><div class="sub">${p.desc}</div><div class="stars">★★★★★ (128)</div><div class="price">৳<span id="pr${oi}">${p.v[0][1]}</span> <s>৳${p.v[0][2]}</s></div><select id="sel${oi}" onchange="document.getElementById('pr${oi}').innerText=products[${oi}].v[this.selectedIndex][1]">${p.v.map(x=>`<option>${x[0]} - ৳${x[1]}</option>`).join('')}</select><button class="add" onclick="add(${oi})">🛒 Add to Cart</button></div>`}).join('');
 }
 function filter(){let q=document.getElementById('search').value;render(products.filter(p=>p.name.includes(q)))}
-function filt(k,el){document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('on'));el.classList.add('on');if(k=='গুঁড়া')render(products.filter(p=>p.tag=='গুঁড়া'));else render(products.filter(p=>p.tag==k))}
+function filt(k,el){document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('on'));el.classList.add('on');render(products.filter(p=>p.tag==k))}
 function showAll(el){document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('on'));el.classList.add('on');render()}
 function add(i){let s=document.getElementById('sel'+i);let v=products[i].v[s.selectedIndex];cart.push({n:products[i].name,sz:v[0],pr:v[1]});document.getElementById('count').innerText=cart.length;alert(products[i].name+' কার্টে যোগ হয়েছে ✅')}
 function openCart(){document.getElementById('cartBox').style.display='block';let h='';let t=0;cart.forEach((c,idx)=>{t+=c.pr;h+=`<div class="row"><span>${c.n} - ${c.sz}</span><b>৳${c.pr} <span onclick="cart.splice(${idx},1);openCart();document.getElementById('count').innerText=cart.length" style="color:red;cursor:pointer"> ✕</span></b></div>`});if(!cart.length)h='<p>কার্ট খালি</p>';document.getElementById('items').innerHTML=h;document.getElementById('total').innerText='পণ্য: ৳'+t+' + ডেলিভারি: ৳130 = মোট: ৳'+(t+130)}
 function closeCart(){document.getElementById('cartBox').style.display='none'}
 function order(){if(!cart.length){alert('কার্ট খালি');return}let n=document.getElementById('name').value,ph=document.getElementById('phone').value,ad=document.getElementById('addr').value;let t=0,msg='আসসালামু আলাইকুম Sunnah Care%0A%0Aআমার অর্ডার:%0A';cart.forEach(c=>{t+=c.pr;msg+=`- ${c.n} (${c.sz}) - ৳${c.pr}%0A`});msg+=`%0Aপণ্য: ৳${t}%0Aডেলিভারি: ৳130%0Aমোট: ৳${t+130}%0A%0Aনাম: ${n}%0Aমোবাইল: ${ph}%0Aঠিকানা: ${ad}`;window.open('https://wa.me/8801684444455?text='+msg)}
-let si=0;setInterval(()=>{let s=document.querySelectorAll('.slide');let d=document.querySelectorAll('.dots span');s[si].classList.remove('on');d[si].classList.remove('on');si=(si+1)%s.length;s[si].classList.add('on');d[si].classList.add('on')},3000);
+let si=0;function upd(){document.getElementById('track').style.transform='translateX(-'+(si*100)+'%)';document.querySelectorAll('#dots span').forEach((d,i)=>d.classList.toggle('on',i==si))}
+function move(n){si=(si+n+4)%4;upd();reset()}function go(n){si=n;upd();reset()}
+let timer=setInterval(()=>{si=(si+1)%4;upd()},3500);function reset(){clearInterval(timer);timer=setInterval(()=>{si=(si+1)%4;upd()},3500)}
+let sx=0;let sl=document.getElementById('slider');sl.addEventListener('touchstart',e=>sx=e.touches[0].clientX);sl.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-sx;if(dx<-40)move(1);if(dx>40)move(-1)});
 render();
 </script></body></html>
